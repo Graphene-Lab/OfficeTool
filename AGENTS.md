@@ -44,3 +44,6 @@ operations (get / query / set / add / remove), validate, batch, schema help, sav
 
 Publishes a GitHub release zip **and** a NuGet package; AgentBridge ships it in every release.
 AIOffice does not build it into its dev `Tools/`.
+
+Publish the `v*` tag (GitHub Release zip) before any host release that must ship it: hosts take
+the latest published zip at build time and the updater replaces `Tools/OfficeTool/` with it.
