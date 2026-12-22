@@ -1,6 +1,7 @@
 # OfficeTool — notes for coding agents
 
-> Read this file first. This repo is one tool plugin of the AIOffice solution: it is compiled on
+> Read this file first. Respect [CONTRIBUTING.md](CONTRIBUTING.md): its rules apply to every change.
+> This repo is one tool plugin of the AIOffice solution: it is compiled on
 > its own and loaded by the hosts from `Tools/OfficeTool/` at runtime.
 
 ## What this is
@@ -12,6 +13,7 @@ operations (get / query / set / add / remove), validate, batch, schema help, sav
 
 | If you touch… | Read first |
 |---|---|
+| any change | [CONTRIBUTING.md](CONTRIBUTING.md) — the rules developers must respect; the agent must follow them |
 | anything | [PLUGIN-GUARDRAILS](../AIOrchestrator/docs-dev/PLUGIN-GUARDRAILS.md) — the contract shared by the 12 plugins; the file lives in the sibling AIOrchestrator repo (private), reachable from the solution checkout |
 | the vendored engine | [VENDOR.md](VENDOR.md) and [NOTICE.md](NOTICE.md) — what is ours and what is not |
 | a design choice already taken | [DECISIONS.md](DECISIONS.md) |
